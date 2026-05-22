@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Golden Kingdom">
+  <rect width="64" height="64" rx="10" fill="#0B0B0B"/>
+  <path d="M14 40h36v6H14z" fill="#D4AF37"/>
+  <path d="M18 36 32 14l14 22h-7l-7-11-7 11z" fill="#F5F1E8"/>
+  <path d="M23 36h18v4H23z" fill="#D4AF37"/>
+</svg>
