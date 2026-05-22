@@ -7,3 +7,5 @@ dev-server.err
 qa-screenshots/
 *.local
 .DS_Store
+
+.vercel

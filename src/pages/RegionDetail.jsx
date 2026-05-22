@@ -20,19 +20,21 @@ export default function RegionDetail({ lang }) {
 
   return (
     <AnimatedPage>
-      <section className="relative flex min-h-[78svh] items-end overflow-hidden px-5 pb-14 pt-32 sm:px-8">
+      <section className="cinematic-hero relative flex min-h-[80svh] items-end overflow-hidden px-5 pb-16 pt-32 sm:px-8">
         <img
           src={region.heroImage}
           alt={isArabic ? region.heroAltAr : region.heroAltEn}
           className="absolute inset-0 h-full w-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-kingdom-black via-kingdom-black/68 to-kingdom-black/18" />
+        <div className="absolute inset-0 bg-gradient-to-t from-kingdom-black via-kingdom-black/70 to-kingdom-black/14" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(11,11,11,0.62),rgba(11,11,11,0.16)_52%,rgba(11,11,11,0.44))]" />
+        <div className="hero-vignette" />
         <div className="relative mx-auto w-full max-w-7xl">
-          <p className="mb-4 text-xs font-bold uppercase tracking-[0.34em] text-kingdom-gold">
+          <p className="mb-4 text-[0.72rem] font-bold uppercase tracking-[0.34em] text-kingdom-gold">
             {isArabic ? "وجهة مختارة" : "Selected destination"}
           </p>
-          <h1 className="text-balance text-5xl font-semibold text-kingdom-sand sm:text-7xl">{name}</h1>
-          <p className="mt-5 max-w-2xl text-xl leading-9 text-kingdom-sand/86">{tagline}</p>
+          <h1 className="hero-title text-balance text-5xl font-semibold text-kingdom-sand sm:text-7xl">{name}</h1>
+          <p className="mt-6 max-w-2xl text-xl leading-9 text-kingdom-sand/84">{tagline}</p>
         </div>
       </section>
 
@@ -45,7 +47,7 @@ export default function RegionDetail({ lang }) {
             />
           </div>
           <div>
-            <p className="text-xl leading-10 text-kingdom-sand/78">{description}</p>
+            <p className="text-xl leading-10 text-kingdom-sand/76">{description}</p>
             <Link className="mt-8 inline-flex text-link" to="/booking">
               {isArabic ? "اطلب برنامجاً خاصاً" : "Request a private itinerary"}
             </Link>
@@ -57,10 +59,10 @@ export default function RegionDetail({ lang }) {
         <div className="grid gap-5 md:grid-cols-3">
           {experiences.map((experience) => (
             <article key={experience} className="quiet-panel">
-              <p className="text-xs font-bold uppercase tracking-[0.28em] text-kingdom-gold">
+              <p className="text-[0.7rem] font-bold uppercase tracking-[0.3em] text-kingdom-gold/90">
                 {isArabic ? "تجربة" : "Experience"}
               </p>
-              <h2 className="mt-5 text-2xl font-semibold text-kingdom-sand">{experience}</h2>
+              <h2 className="mt-6 text-2xl font-semibold leading-tight text-kingdom-sand">{experience}</h2>
             </article>
           ))}
         </div>
@@ -76,14 +78,14 @@ export default function RegionDetail({ lang }) {
               : "Current imagery is documented in the source file as visual references, not claims of exact Saudi locations."
           }
         />
-        <div className="mt-10 grid gap-5 md:grid-cols-2">
+        <div className="mt-12 grid gap-5 md:grid-cols-2">
           {region.gallery.map((item) => (
             <img
               key={item.src + item.altEn}
               src={item.src}
               alt={isArabic ? item.altAr : item.altEn}
               loading="lazy"
-              className="aspect-[4/3] w-full rounded-md object-cover"
+              className="image-lift aspect-[4/3] w-full rounded-md object-cover"
             />
           ))}
         </div>

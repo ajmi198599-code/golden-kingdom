@@ -5,14 +5,14 @@ export default function SectionTitle({ eyebrow, title, body, align = "start", as
   return (
     <div className={`max-w-3xl ${alignment}`}>
       {eyebrow ? (
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.32em] text-kingdom-gold">
+        <p className="mb-4 text-[0.72rem] font-bold uppercase tracking-[0.34em] text-kingdom-gold/90">
           {eyebrow}
         </p>
       ) : null}
-      <Heading className="text-balance text-3xl font-semibold text-kingdom-sand sm:text-4xl lg:text-5xl">
+      <Heading className="text-balance text-3xl font-semibold leading-tight text-kingdom-sand sm:text-4xl lg:text-5xl">
         {title}
       </Heading>
-      {body ? <p className="mt-5 text-base leading-8 text-kingdom-sand/72 sm:text-lg">{body}</p> : null}
+      {body ? <p className="mt-6 max-w-2xl text-base leading-8 text-kingdom-sand/68 sm:text-lg">{body}</p> : null}
     </div>
   );
 }
